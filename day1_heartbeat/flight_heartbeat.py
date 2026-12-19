@@ -1,7 +1,7 @@
-import time
-import csv
-import os
-from datetime import datetime
+import time                                                    #time module for pausing execution 
+import csv                                                      #format and write telemetry data to CSV file
+import os                                                       #used for temperature reading
+from datetime import datetime                                   #used for timestamping telemetry data
 
 LED_TRIGGER = "/sys/class/leds/beaglebone:green:usr3/trigger"
 LED_BRIGHTNESS = "/sys/class/leds/beaglebone:green:usr3/brightness"
